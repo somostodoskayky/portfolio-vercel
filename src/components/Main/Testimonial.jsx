@@ -6,7 +6,7 @@ const testimonials = [
     image: "./testimonial/1.jpg",
     company: "Owner at Prestige Worldwide Apps LLC",
     description:
-      "Rodolfo showed excellent skills as both a mobile developer and consultant but most of all as an excellent developer in chief for the product management in our start-up company. He is easy to work with, creative and enthusiastic. I can highly recommend him for similar positions.",
+      "Kayky showed excellent skills as both a mobile developer and consultant but most of all as an excellent developer in chief for the product management in our start-up company. He is easy to work with, creative and enthusiastic. I can highly recommend him for similar positions.",
     rating: 5, // Add rating property
   },
   {
@@ -14,7 +14,7 @@ const testimonials = [
     image: "./testimonial/2.jpg",
     company: "Mobile App Developer at Expetitle",
     description:
-      "Rodolfo was a pleasure to work with. He completed assignments on time, worked well with our team and was able to add input when working with high-level planning meetings for both our company and its clients. Project managers often left Rodolfo to handle client face-to-face meetings in their absence. Highly recommended",
+      "Kayky was a pleasure to work with. He completed assignments on time, worked well with our team and was able to add input when working with high-level planning meetings for both our company and its clients. Project managers often left Kayky to handle client face-to-face meetings in their absence. Highly recommended",
     rating: 5, // Add rating property
   },
   {
@@ -22,7 +22,7 @@ const testimonials = [
     image: "./testimonial/3.webp",
     company: "CTO at Sarchitech LLC",
     description:
-      "Working with Rodolfo was an absolute pleasure. He brought a fresh perspective to the project and was always eager to learn and improve the quality of the service we built. He dealt with many unseen problems in a graceful and educational way. Would love to work with him again!",
+      "Working with Kayky was an absolute pleasure. He brought a fresh perspective to the project and was always eager to learn and improve the quality of the service we built. He dealt with many unseen problems in a graceful and educational way. Would love to work with him again!",
     rating: 5, // Add rating property
   },
 ];

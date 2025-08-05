@@ -88,7 +88,7 @@ const Contact = () => {
             <div className="py-6">
               <ul className="flex mx-auto w-fit gap-12">
                 <li>
-                  <a href="https://www.linkedin.com/in/rodolfo-guerrero-peinado">
+                  <a href="https://www.linkedin.com/in/kayky-aguiar/">
                     <img
                       src="./contacts/iconmonstr-linkedin-3.svg"
                       alt="contacts"
@@ -99,7 +99,7 @@ const Contact = () => {
                   </a>
                 </li>
                 <li>
-                  <a href="https://github.com/scar813710">
+                  <a href="https://github.com/somostodoskayky">
                     <img
                       src="./contacts/iconmonstr-github-3.svg"
                       alt="contacts"
@@ -110,7 +110,7 @@ const Contact = () => {
                   </a>
                 </li>
                 <li>
-                  <a href="mailto:rodolfguerr@gmail.com">
+                  <a href="mailto:somostodoskayky@gmail.com">
                     <img
                       src="./contacts/iconmonstr-email-10.svg"
                       alt="contacts"
@@ -121,18 +121,7 @@ const Contact = () => {
                   </a>
                 </li>
                 <li>
-                  <a href="https://t.me/chainshifu">
-                    <img
-                      src="./contacts/iconmonstr-telegram-3.svg"
-                      alt="contacts"
-                      className="hover:shadow-[4px_4px_8px_rgba(0,0,0,0.85)] duration-500"
-                      width={35}
-                      height={35}
-                    />
-                  </a>
-                </li>
-                <li>
-                  <a href="https://discord.gg/1279986793160376425">
+                  <a href="https://discord.gg/1379085217364447232">
                     <img
                       src="./contacts/iconmonstr-discord-1.svg"
                       alt="contacts"
