@@ -106,11 +106,11 @@ const Home = () => {
   }, [fullText, isDeleting, index]);
 
   const handleDownload = () => {
-    const fileUrl = "./resume/RodolfoPeinadoGuerreroResume.pdf";
+    const fileUrl = "./resume/resume.pdf";
 
     const link = document.createElement("a");
     link.href = fileUrl;
-    link.setAttribute("download", "RodolfoPeinadoGuerreroResume.pdf");
+    link.setAttribute("download", "resume.pdf");
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -118,43 +118,33 @@ const Home = () => {
 
   return (
     <div className={`mt-10 mb-5`} id="home">
-      <div className="text-white grid lg:grid-cols-2 grid-cols-1 ">
-        <div className="w-full flex items-center justify-center relative z-10">
-          <img
-            src="./profile.jpg"
-            alt="avatar"
-            className=" my-20 w-[50%] rounded-full"
-          />
-          <div className="absolute avatar top-20 w-[50%] aspect-square rounded-full"></div>
-        </div>
-        <div className="my-auto relative">
-          <h1 className="text-4xl ml-0 lg:text-left mt-8 lg:mt-0">
-            <span>I am</span>{" "}
-            <span className="font-bold">Rodolfo Guerrero</span>
-          </h1>
-          <p className=" py-3 text-[18px] text-[#dedede] flex lg:justify-start justify-center">
-            <span className="text-[#c55648]">
-              {fullText} <span className="caret text-white">|</span>
-            </span>
-          </p>
-          <p className="lg:text-left text-justify py-3 text-[18px] text-[#dedede]">
-            Building and Engaging dynamic web applications that captivate <br />{" "}
-            with a blend of creativity and technical expertise.
-          </p>
-          <div className="mx-auto lg:ml-0 w-fit">
-            <button
-              onClick={handleDownload}
-              className="mt-3 border border-white bg-white bg-opacity-0 hover:bg-opacity-30 text-white p-4 rounded-md flex gap-2 items-center duration-300 z-10"
-            >
-              Resume{" "}
-              <img
-                src="./download-icon.svg"
-                alt="icon"
-                width={15}
-                height={10}
-              />
-            </button>
-          </div>
+      <div className="my-auto relative flex flex-col py-20 items-center text-white w-full">
+        <h1 className="text-4xl ml-0 lg:text-left mt-8 lg:mt-0">
+          <span>I am</span>{" "}
+          <span className="font-bold">Kayky Aguiar</span>
+        </h1>
+        <p className=" py-3 text-[18px] text-[#dedede] flex lg:justify-start justify-center">
+          <span className="text-[#c55648]">
+            {fullText} <span className="caret text-white">|</span>
+          </span>
+        </p>
+        <p className="text-center py-3 text-[18px] text-[#dedede]">
+          Building and Engaging dynamic web applications that captivate <br />{" "}
+          with a blend of creativity and technical expertise.
+        </p>
+        <div>
+          <button
+            onClick={handleDownload}
+            className="mt-3 border border-white bg-white bg-opacity-0 hover:bg-opacity-30 text-white p-4 rounded-md flex gap-2 items-center duration-300 z-10"
+          >
+            Resume{" "}
+            <img
+              src="./download-icon.svg"
+              alt="icon"
+              width={15}
+              height={10}
+            />
+          </button>
         </div>
       </div>
       <div className="mb-32 mt-32 bg-white dark:bg-black dark:bg-opacity-40 bg-opacity-30 rounded-md text lg:flex lg:justify-around grid sm:grid-cols-2 gap-8 py-6 px-6">
