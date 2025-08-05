@@ -8,21 +8,16 @@ const About = () => {
       <div className="grid lg:grid-cols-2 relative">
         <div className="text-[#dedede] py-6">
           <div className="text-justify pb-10 border-b border-[#e6e6e693] w-full ">
-            <p className="indent-4 w-full">
-              Full Stack Developer with over 10 years of experience,
-              specializing in JavaScript frameworks such as Node.js, React.js,
-              and Vue.js.
+            <p className="w-full">
+            Ambitious full-stack developer with over 8 years of experience in web development, front-end engineering, and artificial intelligence. Skilled in building scalable web applications from front to back, with deep expertise in modern front-end technologies such as React, Vue, Angular, HTML, CSS, and JavaScript. Passionate about crafting responsive, user-friendly interfaces and turning design ideas into clean, maintainable code.
             </p>
             <br />
-            <p className="indent-4 w-full">
-              Having a proven track record of delivering high-quality, scalable
-              web applications while emphasizing clean code and user experience.
+            <p className="w-full">
+              Experienced in leading UI/UX improvements, collaborating within Agile teams, mentoring junior developers, and consistently delivering high-quality products on schedule. Strong background in integrating Al solutions to solve complex, real-world problems efficiently. Continuously focused on performance optimization, best practices, and staying up to date with the latest tools and trends.
             </p>
             <br />
-            <p className="indent-4 w-full">
-              Passionate about collaboration, I thrive in cross-functional
-              teams, ensuring that projects align with business objectives and
-              user needs.
+            <p className="w-full">
+              Currently focused on growing as a senior freelancer, with the goal of becoming a top-rated talent on this and other freelancing platforms by delivering impactful solutions and exceptional user experiences.
             </p>
           </div>
           <div className="my-6 pl-6">
@@ -35,7 +30,7 @@ const About = () => {
                   Phone No:
                 </span>
                 <a className="italic hover:underline" href="tel:+12029708048">
-                  +1 (202) 970 8048
+                  +55 27988231094
                 </a>
               </li>
               <li className="flex flex-col esm:flex-row  py-2">
@@ -46,7 +41,7 @@ const About = () => {
                   className="italic hover:underline"
                   href="mailto:rodolfguerr@gmail.com"
                 >
-                  rodolfguerr@gmail.com
+                  somostodoskayky@gmail.com
                 </a>
               </li>
               <li className="flex flex-col esm:flex-row  py-2 w-full">
@@ -55,9 +50,11 @@ const About = () => {
                 </span>
                 <a
                   className="italic hover:underline "
-                  href="https://maps.app.goo.gl/wXzfYMT7ZsAoBeC68"
+                  href="https://www.google.com/maps/place/R.+Recife,+141+-+510+-+Jardim+Limoeiro,+Serra+-+ES,+29164-063,+Brazil/@-20.1982136,-40.2326253,1715m/data=!3m1!1e3!4m5!3m4!1s0xb81f27b140db71:0xb9906c6fe8c79a19!8m2!3d-20.2008749!4d-40.2348786?entry=ttu&g_ep=EgoyMDI1MDgwMy4wIKXMDSoASAFQAw%3D%3D"
+                  target="_blank"
+                  rel="noreferrer"
                 >
-                  Calle 23# 68-89 Medellín
+                  Rua Recife, 141 APT: 510
                 </a>
               </li>
               <li className="flex flex-col esm:flex-row  py-2 w-full">

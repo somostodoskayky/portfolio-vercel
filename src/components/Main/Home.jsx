@@ -79,7 +79,7 @@ const Home = () => {
     return () => {
       intervals.forEach(clearInterval);
     };
-  }, [data]); // This hook will run only once when the component mounts
+  }, []); // This hook will run only once when the component mounts
 
   useEffect(() => {
     const typeEffect = () => {
