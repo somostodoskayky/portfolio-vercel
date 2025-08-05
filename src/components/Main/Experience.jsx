@@ -65,7 +65,7 @@ const experiences = [
   {
     company: "Federal University of Espírito Santo",
     role: "Bachelor of Computer Science",
-    duration: "March 2015 - Dec 2018",
+    duration: "March 2014 - Dec 2018",
     description: [],
   },
 ];
