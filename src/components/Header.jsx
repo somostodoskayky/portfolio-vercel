@@ -78,7 +78,7 @@ const Header = () => {
       >
         <p className="text-white font-extrabold text-[32px] cursor-pointer flex">
           <img
-            src={!isScrolled ? "./white-logo.png" : "./logo.png"}
+            src={!isScrolled ? "./logo.png" : "./logo.png"}
             alt="Logo"
             width={200}
             height={30}
