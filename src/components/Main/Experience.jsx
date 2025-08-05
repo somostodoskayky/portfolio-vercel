@@ -3,65 +3,69 @@ import "./Experience.css";
 
 const experiences = [
   {
-    company: "Flatworld Solutions",
-    role: "Senior Full-Stack Developer",
-    duration: "Mar 2020 - Present",
-    location: "Princeton, United State",
+    company: "Avantsoft",
+    role: "Senior Frontend Engineer",
+    duration: "May 2024 - June 2025",
+    location: "Salvador, Brazil",
     description: [
-      "Designed and developed scalable web applications using React, Vue, and Angular on the frontend, and Django, FastAPI, Node.js, and Golang on the backend.",
-      "Led migration of monolithic architecture to microservices using Golang and Spring Boot, improving maintainability.",
-      "Delivered several AI products using LLM, RAG, Langchain, Pinecone, NLP, and DeepAI, streamlining deployment cycles.",
-      "Built RESTful and GraphQL APIs for enterprise-level applications, enabling seamless communication across services.",
-      "Integrated cloud infrastructure (AWS, Azure, GCP) to support scalable, secure deployments and optimized CI/CD pipelines using GitHub Actions and Terraform.",
-      "Managed data models using SQL (PostgreSQL, MySQL) and NoSQL (MongoDB, Firebase), implementing performance optimizations and security protocols.",
-      "Developed Shopify-based e-commerce platforms with Stripe integration and headless CMS.",
-      "Built and deployed Docker/Kubernetes solutions for container orchestration, enhancing scalability and availability.",
-      "Automated testing and E2E testing suites using Selenium, Cypress, and Jest.",
-      "Mentored junior developers and contributed to improving team productivity and engineering culture.",
+      "Built a React web app to manage server resources. Included login, a central dashboard, resource tree navigation, search, and dynamic charts.",
+      "Designed an animated savings chart to visually demonstrate cost benefits to prospective users.",
+      "Integrated data from multiple external services via a high-performance Starlette + FastAPI microservice, boosting overall performance by 450%.",
+      "Built REST API automation tests using JavaScript with Chai and native Promises for asynchronous handling.",
+      "Wrote and executed end-to-end (E2E) tests using the Playwright framework to ensure a seamless user experience.",
+      "Configured Docker containers for both development and production environments, ensuring consistent builds and simplified deploymen."
     ],
   },
   {
-    company: "DevCrew I/O",
-    role: "Full Stack Developer",
-    duration: "Apr 2019 - Jan 2020",
-    location: "Singapore, Singapore",
+    company: "NGX Interactive",
+    role: "Frontend Engineer",
+    duration: "Apr 2023 - Aug 2024",
+    location: "Vancouver, Canada",
     description: [
-      "Developed full stack features using React, Express, and Firebase for mobile-first and web applications.",
-      "Built and maintained RESTful APIs and serverless functions deployed on GCP.",
-      "Implemented authentication and authorization layers using Firebase Auth and OAuth providers.",
-      "Enhanced UX/UI in collaboration with designers using Tailwind CSS and Material UI.",
-      "Wrote unit and integration tests with Mocha and Chai to ensure reliability and maintainability."
+      "Developed the front-end for the admin UI using React, TypeScript, and Tailwind CSS, delivering a responsive and user-friendly interface for a healthcare platform.",
+      "Designed and developed reusable React components and front-end services using TypeScript to support dashboards, appointment scheduling and booking, payments, administration, and subscriptions.",
+      "Built front-end applications with React and Vue, capable of handling over 200 requests per second, ensuring high performance under load.",
+      "Created an abstract front-end architecture using React and TypeScript, designed to integrate with various REST API schemas and third-party providers.",
+      "Collaborated closely with designers to enhance user experience and maintain visual and functional consistency across platforms.",
+      "Conducted unit testing for front-end components using Jest, Mocha, and TypeScript, ensuring high reliability and code quality.",
+      "Applied Agile methodology using Jira to deliver the minimum viable product (MVP) within three months.",
+      "Participated in client meetings to gather requirements and refine UI/UX interactions, ensuring alignment with project goal."
     ],
   },
   {
-    company: "Appnovation Technologies",
-    role: "Full Stack Developer",
-    duration: "Apr 2016 - Feb 2019",
-    location: "Hong Kong, Hong Kong",
+    company: "Loblaw Digital",
+    role: "Frontend Engineer",
+    duration: "July 2020 - March 2022",
+    location: "Toronto, Canada",
     description: [
-      "Delivered robust backend systems with Django, Ruby on Rails, and Spring Boot across healthcare and finance sectors.",
-      "Developed SPAs using Angular and React, ensuring performance and accessibility compliance. Integrated third-party APIs and managed secure data pipelines across distributed systems.",
-      "Led backend optimization initiatives, reducing query response time and improving database indexing strategies.",
-      "Participated in regular sprint planning, retrospectives, and pair programming sessions."
+      "Converted a traditional web application into a React-based single-page application (SPA).",
+      "Implemented a JavaScript state management system to ensure seamless navigation and improved performance.",
+      "Maintained and enhanced existing front-end features across multiple projects, applying React best practices to ensure long-term usability, scalability, and stability.",
+      "Designed and developed RESTful APIs and serverless functions hosted on Google Cloud Platform (GCP), ensuring efficient backend communication and seamless deployment.",
+      "Implemented secure authentication and authorization layers using Firebase Auth and various OAuth providers to enhance user management and security.",
+      "Collaborated closely with designers to improve the overall UX/UI, utilizing Tailwind CSS and Material-Ul to create responsive, visually appealing interfaces.",
+      "Developed unit and integration tests with Jest to ensure code reliability, thorough validation, and ease of future maintenance.",
+      "Managed version control using Git and utilized Docker to streamline development processes, providing a containerized environment for both development and deploymen.",
     ],
   },
   {
-    company: "WestRoadSouth Limited",
-    role: "Frontend Developer",
-    duration: "Feb 2014 - Mar 2016",
-    location: "Hong Kong, Hong Kong SAR",
+    company: "Globalcot FZE",
+    role: "Wordpress Developer",
+    duration: "June 2018 - Mar 2020",
+    location: "Dubai, AUE",
     description: [
-      "Assisted in frontend development using HTML, CSS, and JavaScript, contributing to ecommerce and CMS projects.",
-      "Ensured responsive design and cross-browser compatibility across all devices.",
-      "Collaborated on debugging and resolving issues under mentorship from senior engineers.",
-      "Applied best practices in code readability, version control, and component reusability.",
-      "Participated in client meetings to gather requirements and refine UI/UX interactions."
+      "Designed and developed modern websites on the WordPress platform, tailored specifically for commercial clients, ensuring both aesthetic appeal and functionality",
+      "Created custom WordPress themes and plugins, providing unique solutions for business clients and individual users, enhancing user experience and site performance",
+      "Identified and resolved security vulnerabilities on client websites, implementing best practices to safeguard their online presence",
+      "Optimized on-site SEO for commercial clients, significantly improving search engine rankings and increasing organic traffic",
+      "Collaborated closely with graphic designers to produce visually compelling designs for both web and print, ensuring brand consistency across all platforms",
+      "Developed custom code to modify and enhance the behavior of shopping cart systems, improving the overall user experience and increasing conversion rates",
     ],
   },
   {
-    company: "Jiangnan University",
-    role: "Bachelor's in Computer Science ",
-    duration: "Apr 2009 - Oct 2013",
+    company: "Federal University of Espírito Santo",
+    role: "Bachelor of Computer Science",
+    duration: "March 2015 - Dec 2018",
     description: [],
   },
 ];
@@ -76,16 +80,14 @@ const Experience = () => {
           {experiences.map((experience, index) => (
             <div
               key={index}
-              className={` ${
-                index !== 0 && "lg:-mt-[150px]"
-              } mb-6 w-[90%] pt-5 relative experience-card lg:after:left-[50%] lg:before:left-[50%] after:-left-[5.5%] before:-left-[5.5%]`}
+              className={` ${index !== 0 && "lg:-mt-[150px]"
+                } mb-6 w-[90%] pt-5 relative experience-card lg:after:left-[50%] lg:before:left-[50%] after:-left-[5.5%] before:-left-[5.5%]`}
             >
               <div
-                className={` relative text-black p-6 ${
-                  index % 2 !== 1
-                    ? "content-left"
-                    : "content-right lg:ml-[55%] "
-                }  border-white border rounded-md hover:bg-white hover:dark:bg-black hover:dark:bg-opacity-40 hover:bg-opacity-30 duration-300 lg:w-[45%] `}
+                className={` relative text-black p-6 ${index % 2 !== 1
+                  ? "content-left"
+                  : "content-right lg:ml-[55%] "
+                  }  border-white border rounded-md hover:bg-white hover:dark:bg-black hover:dark:bg-opacity-40 hover:bg-opacity-30 duration-300 lg:w-[45%] `}
               >
                 <h3 className="font-bold text-[#ff7979] text-left text-[24px]">
                   {experience.company}
