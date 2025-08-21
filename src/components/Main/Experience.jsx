@@ -63,7 +63,7 @@ const experiences = [
     ],
   },
   {
-    company: "Federal University of Espírito Santo",
+    company: "Ontario Tech University",
     role: "Bachelor of Computer Science",
     duration: "March 2014 - Dec 2018",
     description: [],
