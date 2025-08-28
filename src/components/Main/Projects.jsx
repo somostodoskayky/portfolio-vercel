@@ -6,7 +6,7 @@ import Modal from "../Common/Modal";
 const projects = [
   {
     image:
-      "https://github.com/scar813710/Image-gallary/blob/master/portfolio/projects/digital-marketing-business-website/hero-section.gif?raw=true",
+      "/projects/digital-marketing-business-website/hero-section.gif?raw=true",
     url: "",
     github: "",
     title: "Digital Marketing Business Website",
@@ -20,7 +20,7 @@ const projects = [
   },
   {
     image:
-      "https://raw.githubusercontent.com/scar813710/Image-gallary/refs/heads/master/portfolio/projects/Game/hero-section.webp",
+      "/projects/Game/hero-section.png",
     url: "",
     github: "",
     title: "Game Project",
@@ -34,7 +34,7 @@ const projects = [
   },
   {
     image:
-      "https://raw.githubusercontent.com/scar813710/Image-gallary/refs/heads/master/portfolio/projects/Web-developement-website/hero-section.webp",
+      "/projects/Web-developement-website/hero-section.jpg",
     url: "",
     github: "",
     title: "Web Development Website",
@@ -48,7 +48,7 @@ const projects = [
   },
   {
     image:
-      "https://raw.githubusercontent.com/scar813710/Image-gallary/refs/heads/master/portfolio/projects/cake-shop/hero-section.webp",
+      "/projects/cake-shop/hero-section.png",
     url: "",
     github: "",
     title: "Cake Shop",
@@ -62,7 +62,7 @@ const projects = [
   },
   {
     image:
-      "https://raw.githubusercontent.com/scar813710/Image-gallary/refs/heads/master/portfolio/projects/Real-estate/hero-section.webp",
+      "/projects/Real-estate/hero-section.png",
     url: "",
     github: "",
     title: "Real Estate Agency",
@@ -76,7 +76,7 @@ const projects = [
   },
   {
     image:
-      "https://raw.githubusercontent.com/scar813710/Image-gallary/refs/heads/master/portfolio/projects/Automatic-medical-billing/hero-section.webp",
+      "/projects/Automatic-medical-billing/hero-section.jpg",
     url: "",
     github: "",
     title: "Automatic Medical Billing",
@@ -90,7 +90,7 @@ const projects = [
   },
   {
     image:
-      "https://raw.githubusercontent.com/scar813710/Image-gallary/refs/heads/master/portfolio/projects/project-management-system/hero-section.webp",
+      "/projects/project-management-system/hero-section.jpg",
     url: "",
     github: "",
     title: "Project Management System",
@@ -104,7 +104,7 @@ const projects = [
   },
   {
     image:
-      "https://raw.githubusercontent.com/scar813710/Image-gallary/refs/heads/master/portfolio/projects/Agency-website/hero-section.webp",
+      "/projects/Agency-website/hero-section.jpg",
     url: "",
     github: " ",
     title: "Digital Marketing Website",
