@@ -1,33 +1,6 @@
 import React, { useEffect, useState } from "react";
 import "./Home.css";
 
-const personalDatas = [
-  {
-    number: 18, // target value
-    unit: "+",
-    type: "Project Completed",
-    color: "#f7c0a1",
-  },
-  {
-    number: 100, // target value
-    unit: "%",
-    type: "Satisfaction of Customers",
-    color: "#f7a1a1",
-  },
-  {
-    number: 24500, // target value
-    unit: "+",
-    type: "Development Hours",
-    color: "#94ebcb",
-  },
-  {
-    number: 900, // target value
-    unit: "K+",
-    type: "Total Earning",
-    color: "#dedede",
-  },
-];
-
 const myRole = [
   "Full Stack Developer",
   "Frontend Developer",
@@ -35,51 +8,9 @@ const myRole = [
 ];
 
 const Home = () => {
-  const [data, setData] = useState(
-    personalDatas.map((item) => ({ ...item, current: 0 })) // Initialize with current values as 0
-  );
-
   const [fullText, setFullText] = useState("");
   const [index, setIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
-
-  useEffect(() => {
-    const intervals = []; // Array to hold interval IDs for cleanup
-
-    data.forEach((item, idx) => {
-      const endValue = item.number;
-      const duration = 1500; // duration of the animation in ms
-      const stepTime = Math.floor(duration / endValue);
-
-      let currentValue = 0;
-
-      const intervalId = setInterval(() => {
-        if (currentValue < endValue) {
-          currentValue =
-            endValue > 10000
-              ? currentValue + 101
-              : endValue > 100
-              ? currentValue + 5
-              : currentValue + 1;
-
-          setData((prevData) => {
-            const newData = [...prevData]; // Avoid mutating state directly
-            newData[idx].current = currentValue;
-            return newData;
-          });
-        } else {
-          clearInterval(intervalId);
-        }
-      }, stepTime);
-
-      intervals.push(intervalId); // Store the interval ID for cleanup
-    });
-
-    // Cleanup function to clear intervals on component unmount
-    return () => {
-      intervals.forEach(clearInterval);
-    };
-  }, [data]); // This hook will run only once when the component mounts
 
   useEffect(() => {
     const typeEffect = () => {
@@ -146,20 +77,6 @@ const Home = () => {
             />
           </button>
         </div>
-      </div>
-      <div className="mb-32 mt-32 bg-white dark:bg-black dark:bg-opacity-40 bg-opacity-30 rounded-md text lg:flex lg:justify-around grid sm:grid-cols-2 gap-8 py-6 px-6">
-        {data.map((item, index) => (
-          <div key={index}>
-            <p
-              style={{ color: item.color }}
-              className={`font-extrabold text-[28px]`}
-            >
-              {item.current}
-              {item.unit}
-            </p>
-            <p className={`text-[#dedede]`}>{item.type}</p>
-          </div>
-        ))}
       </div>
     </div>
   );

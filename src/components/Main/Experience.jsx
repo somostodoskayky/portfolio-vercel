@@ -3,10 +3,22 @@ import "./Experience.css";
 
 const experiences = [
   {
+    company: "Companion Group Ltd.",
+    role: "Senior FullStack Engineer",
+    duration: "Feb 2026 - Jul 2026",
+    location: "Chislehurst, Greater London, UK",
+    description: [
+      "Delivered freelance and consulting projects focused on AI implementation, application refactoring, and full-stack modernization for retail and business-facing platforms.",
+      "Built AI-powered features using LLM APIs, prompt engineering, Python services, and NodeJS APIs to support automation, content processing, and internal productivity workflows.",
+      "Refactored legacy React, Angular, NodeJS, and Python codebases, improving maintainability, performance, and long-term scalability.",
+      "Worked directly with clients to clarify requirements, build REST APIs, improve frontend workflows, support cloud deployments, and troubleshoot production issues.",
+    ],
+  },
+  {
     company: "Avantsoft",
-    role: "Senior Fullstack Engineer",
-    duration: "May 2022 - Aug 2025",
-    location: "Salvador, Brazil",
+    role: "Senior FullStack Engineer",
+    duration: "May 2022 - Feb 2026",
+    location: "San Jose, US",
     description: [
       "Contributed as a vital member of a Scrum team, developing a comprehensive NodeJS, React, and GraphQL application that served as the central administration system for the entire product.",
       "Collaborated within a small agile team to take ownership of an internal Angular component library, providing updates and bug fixes to support internal teams effectively.",
@@ -14,12 +26,12 @@ const experiences = [
       "Utilized large language models (LLMs) to classify news content into multiple categories and to filter out advertisements and other unwanted material, improving content moderation processes.",
       "Created Elasticsearch indexes from company data and Kafka topics for efficient data retrieval and management within production systems.",
       "Played a key role in the recruitment of developers, helping to build a skilled and cohesive team.",
-      "Mentored junior developers by sharing knowledge and guiding their professional growth, fostering a collaborative team environment."
+      "Mentored junior developers by sharing knowledge and guiding their professional growth, fostering a collaborative team environment.",
     ],
   },
   {
     company: "NGX Interactive",
-    role: "Fullstack Engineer",
+    role: "FullStack Developer",
     duration: "Apr 2020 - May 2022",
     location: "Vancouver, Canada",
     description: [
@@ -28,22 +40,22 @@ const experiences = [
       "Delivered front-end feature updates and enhancements for an existing React-based administration application, ensuring alignment with evolving requirements.",
       "Handled the implementation of automated unit and E2E tests using Jest and Playwright.",
       "Integrated the Plexus API with Google Cloud Platform, AWS, Microsoft Azure, Oracle Cloud Infrastructure to automate cluster management.",
-      "Developed REST API in Django framework for data management with custom filters using Elasticsearch on AWS."
+      "Developed REST API in Django framework for data management with custom filters using Elasticsearch on AWS.",
     ],
   },
   {
     company: "Loblaw Digital",
-    role: "Web Developer",
-    duration: "June 2017 - March 2020",
+    role: "FullStack Developer",
+    duration: "Jun 2017 - Mar 2020",
     location: "Toronto, Canada",
     description: [
       "Conceived, planned, and developed a web application using React and Angular to enhance the production process and knowledge management.",
-      "Built a wide range of front-end experiences for numerous clients in different industries, demonstrating adaptability and diverse technical application.",
+      "Built a wide range of front-end experiences for numerous clients in different industries, demonstrate adaptability and diverse technical applications.",
       "Leveraged back-end technologies (NodeJS, Express, MongoDB) and front-end frameworks (React) to implement robust solutions, including integration testing.",
       "Developed the front-end for a solution using TypeScript and AngularJS, ensuring seamless user experiences.",
       "Designed and created a REST API for managing datasets, built with Python and FastAPI.",
       "Re-engineered a legacy PHP back-end to Python using Flask, improving system reliability and implementing comprehensive unit tests.",
-      "Integrated data fetching from PostgreSQL and PostGIS databases, optimizing data retrieval and management."
+      "Integrated data fetching from PostgreSQL and PostGIS databases, optimizing data retrieval and management.",
     ],
   },
   {
