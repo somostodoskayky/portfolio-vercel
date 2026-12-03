@@ -9,15 +9,7 @@ const About = () => {
         <div className="text-[#dedede] py-6">
           <div className="text-justify pb-10 border-b border-[#e6e6e693] w-full ">
             <p className="w-full">
-            Ambitious full-stack developer with over 8 years of experience in web development, front-end engineering, and artificial intelligence. Skilled in building scalable web applications from front to back, with deep expertise in modern front-end technologies such as React, Vue, Angular, HTML, CSS, and JavaScript. Passionate about crafting responsive, user-friendly interfaces and turning design ideas into clean, maintainable code.
-            </p>
-            <br />
-            <p className="w-full">
-              Experienced in leading UI/UX improvements, collaborating within Agile teams, mentoring junior developers, and consistently delivering high-quality products on schedule. Strong background in integrating Al solutions to solve complex, real-world problems efficiently. Continuously focused on performance optimization, best practices, and staying up to date with the latest tools and trends.
-            </p>
-            <br />
-            <p className="w-full">
-              Currently focused on growing as a senior freelancer, with the goal of becoming a top-rated talent on this and other freelancing platforms by delivering impactful solutions and exceptional user experiences.
+            Senior Software & AI Engineer with more than 9 years of professional experience, with expertise in front-end technologies like React, Angular, TypeScript, and back-end technologies like Node.js and Python. Proficient in creating scalable solutions through Next.js, GraphQL, REST APIs, AWS, and Microsoft Azure. I have practical experience in AI implementation, prompt engineering, end-to-end AI workflows, and business process automation with the help of large language models (LLMs). Software architecture, application modernization, automated testing, and CI/CD are my areas of interest, and I use AI coding tools like Claude Code and Cursor to improve development productivity.
             </p>
           </div>
           <div className="my-6 pl-6">

@@ -5,13 +5,16 @@ const experiences = [
   {
     company: "Companion Group Ltd.",
     role: "Senior FullStack Engineer",
-    duration: "Feb 2026 - Jul 2026",
+    duration: "Feb 2026 - Nov 2026",
     location: "Chislehurst, Greater London, UK",
     description: [
-      "Delivered freelance and consulting projects focused on AI implementation, application refactoring, and full-stack modernization for retail and business-facing platforms.",
-      "Built AI-powered features using LLM APIs, prompt engineering, Python services, and NodeJS APIs to support automation, content processing, and internal productivity workflows.",
-      "Refactored legacy React, Angular, NodeJS, and Python codebases, improving maintainability, performance, and long-term scalability.",
-      "Worked directly with clients to clarify requirements, build REST APIs, improve frontend workflows, support cloud deployments, and troubleshoot production issues.",
+      "AI implementation, application refactoring, and full-stack modernization are among the deliverables within consulting projects for retail and business-oriented platforms.",
+      "Created features related to AI integration using LLM APIs, prompt engineering, a Python service layer, and Node.js application implementation.",
+      "Revised legacy React, Angular, Node.js, and Python applications for better maintainability and scalability.",
+      "Leveraged AI coding solutions such as Claude Code and Cursor in order to assist in refactoring, code generation, debugging, and boosting development productivity.",
+      "Communicated directly with clients to understand their needs, implement the solution, and solve cloud infrastructure issues.",
+      "Developed end-to-end AI workflows using Python and LLM integration for orchestrating unstructured data processing and automating business workflows.",
+      "Created REST APIs and optimized backend services through Node.js and Python in order to integrate AI and perform application modernization."
     ],
   },
   {
@@ -20,13 +23,14 @@ const experiences = [
     duration: "May 2022 - Feb 2026",
     location: "San Jose, US",
     description: [
-      "Contributed as a vital member of a Scrum team, developing a comprehensive NodeJS, React, and GraphQL application that served as the central administration system for the entire product.",
-      "Collaborated within a small agile team to take ownership of an internal Angular component library, providing updates and bug fixes to support internal teams effectively.",
-      "Developed and integrated REST APIs using Python (FastAPI and Django), reducing response latency by 45% and improving system throughput.",
-      "Utilized large language models (LLMs) to classify news content into multiple categories and to filter out advertisements and other unwanted material, improving content moderation processes.",
-      "Created Elasticsearch indexes from company data and Kafka topics for efficient data retrieval and management within production systems.",
-      "Played a key role in the recruitment of developers, helping to build a skilled and cohesive team.",
-      "Mentored junior developers by sharing knowledge and guiding their professional growth, fostering a collaborative team environment.",
+      "Worked as part of the Scrum team, working on a full-stack Node.js, React, and GraphQL application that acts as the central administrative system for the whole product.",
+      "As part of a small agile team, was responsible for an internal Angular component library, implementing AI functionality, and providing updates and fixes to the library for the use of internal teams.",
+      "Built and implemented REST APIs using Python (FastAPI and Django), which helped decrease response time by 45% and improved system throughput.",
+      "Implemented LLMs (large language models) for classifying news content and filtering advertisements and other unwanted content.",
+      "Generated Elasticsearch indexes from company data and Kafka topics for better data handling in production.",
+      "Managed CI/CD pipelines with Azure DevOps, performing automated builds, deployment of applications, and maintenance of the production environment on Microsoft Azure.",
+      "Participated in the hiring process of developers, building a skilled team.",
+      "Helped junior developers by mentoring them professionally and building team spirit."
     ],
   },
   {
@@ -35,12 +39,12 @@ const experiences = [
     duration: "Apr 2020 - May 2022",
     location: "Vancouver, Canada",
     description: [
-      "Built the application using NodeJS, MongoDB, and React, Next.js tech stack, incorporating Google Maps API for georeferencing user and commercial establishment data.",
-      "Developed and maintained a telehealth platform using NodeJS, React, TailwindCSS, Twilio, and WebRTC in a just-in-time manner.",
-      "Delivered front-end feature updates and enhancements for an existing React-based administration application, ensuring alignment with evolving requirements.",
-      "Handled the implementation of automated unit and E2E tests using Jest and Playwright.",
-      "Integrated the Plexus API with Google Cloud Platform, AWS, Microsoft Azure, Oracle Cloud Infrastructure to automate cluster management.",
-      "Developed REST API in Django framework for data management with custom filters using Elasticsearch on AWS.",
+      "Created an application with Node.js, MongoDB, React, and Next.js, with the inclusion of the Google Maps API to georeference both users and commercial establishments.",
+      "Developed and maintained a telehealth platform using Node.js, React, Tailwind CSS, Twilio, and WebRTC.",
+      "Provided feature enhancements for an existing React-based administration application's frontend in accordance with changing requirements.",
+      "Applied automated unit and E2E testing methods of the application using Jest and Playwright.",
+      "Integrated the Plexus API with Google Cloud Platform, AWS, Microsoft Azure, and Oracle Cloud Infrastructure to facilitate automated cluster management.",
+      "Created a REST API with the Django framework for managing data with custom filters using Elasticsearch on AWS."
     ],
   },
   {
@@ -49,13 +53,13 @@ const experiences = [
     duration: "Jun 2017 - Mar 2020",
     location: "Toronto, Canada",
     description: [
-      "Conceived, planned, and developed a web application using React and Angular to enhance the production process and knowledge management.",
-      "Built a wide range of front-end experiences for numerous clients in different industries, demonstrate adaptability and diverse technical applications.",
-      "Leveraged back-end technologies (NodeJS, Express, MongoDB) and front-end frameworks (React) to implement robust solutions, including integration testing.",
-      "Developed the front-end for a solution using TypeScript and AngularJS, ensuring seamless user experiences.",
-      "Designed and created a REST API for managing datasets, built with Python and FastAPI.",
-      "Re-engineered a legacy PHP back-end to Python using Flask, improving system reliability and implementing comprehensive unit tests.",
-      "Integrated data fetching from PostgreSQL and PostGIS databases, optimizing data retrieval and management.",
+      "Created a web application that uses React and Angular to improve the production and knowledge management processes.",
+      "Created a variety of front-end designs for many different clients operating in various industries, proving flexibility and versatile use of technology.",
+      "Applied back-end technologies (Node.js, Express, MongoDB) and front-end frameworks (React) in order to create efficient solutions, such as integration testing.",
+      "Created the front-end for a solution that uses TypeScript and AngularJS.",
+      "Designed and created a REST API for data set management, using Python and FastAPI framework.",
+      "Redesigned an old PHP back-end into a new solution using Python and the Flask framework, adding unit tests.",
+      "Implemented data fetching from PostgreSQL and PostGIS databases."
     ],
   },
   {
